@@ -1,0 +1,43 @@
+{
+    "Version": "2.5",
+    "IDs": [
+        {
+            "Id": 5,
+            "Categories": [
+                "FOG Tactical Vests",
+                "FOG Tactical Tops",
+                "FOG Tools",
+                "FOG Shirts",
+                "FOG SF Covers",
+                "FOG Pouches",
+                "FOG Patches",
+                "FOG Pants",
+                "FOG Panels",
+                "FOG Night Vision",
+                "FOG Medical",
+                "FOG Masks",
+                "FOG Holsters",
+                "FOG Pilot Helmets & Visors",
+                "FOG Helmets",
+                "FOG Headsets",
+                "FOG Hats",
+                "FOG Gloves",
+                "FOG Glasses",
+                "FOG Ghillie",
+                "FOG Gas Masks",
+                "FOG Flight Suits",
+                "FOG Flag Rolls",
+                "FOG FC Accessories",
+                "FOG FASTMT Accessories",
+                "FOG Belts",
+                "FOG Boots & Shoes",
+                "FOG Beard & Mustache",
+                "FOG Batteries",
+                "FOG Bags & Backpacks",
+                "FOG Airframe Covers"
+            ],  
+            "LicencesRequired": [],
+            "CurrenciesAccepted": []
+        }
+    ]
+}
